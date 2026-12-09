@@ -4,7 +4,7 @@
     "id": "sdnet2018-classification",
     "name": "SDNET2018",
     "short_name": "sdnet2018-cls",
-    "description": "Classification packaging of SDNET2018 concrete crack imagery with image-level labels for cracked and non-cracked surfaces.",
+    "description": "SDNET2018 is a concrete crack classification dataset of bridge deck, wall, and pavement patches labeled as cracked or non-cracked.",
     "year": 2018
   },
   "project_context": {
@@ -111,15 +111,15 @@
     "countries": [
       {
         "name": "United States",
-        "image_count": 8484,
-        "annotated_image_count": 8484,
-        "annotation_coverage": 1
+        "image_count": 56091,
+        "annotated_image_count": 56091,
+        "annotation_coverage": 1.0
       }
     ],
     "temporal_scope": "Published 2018; collected at the SMASH Laboratory and campus of Utah State University, Logan, Utah, USA"
   },
   "quality_assurance": {
-    "annotation_quality": "Image-level folder labels assigned to 256x256 patches (~60 mm x 60 mm each, crack widths 0.06-25 mm) segmented from 230 full-resolution (4068x3456) Nikon RGB images (54 bridge decks, 104 pavements, 72 walls) captured at a 500 mm working distance. The released archive contains 56,091 patches (21,725 uncracked pavement patches vs 21,726 reported in Table 1 of the Data in Brief article). Across the 56,091 files, there are 56,078 unique SHA-256 hashes (13 byte-identical *_2.jpg duplicate pairs in the bridge_deck subset, including 1 pair across cracked and non-cracked: 7039-112.jpg vs 7039-112_2.jpg).",
+    "annotation_quality": "Image-level folder labels assigned to 256x256 patches (~60 mm x 60 mm each, crack widths 0.06-25 mm) segmented from 230 full-resolution (4068x3456) Nikon RGB images (54 bridge decks, 104 pavements, 72 walls) captured at a 500 mm working distance. The released archive contains 56,091 patches (21,725 uncracked pavement patches vs 21,726 reported in Table 1 of the Data in Brief article).",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset and data article"
   },
