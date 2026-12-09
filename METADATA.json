@@ -18,7 +18,7 @@
     "task_classification": {
       "primary_task": "classification"
     },
-    "label_taxonomy_version": "road_damage_v2.1"
+    "label_taxonomy_version": "road_damage_v2.2"
   },
   "imaging_setup": {
     "camera": "16 MP Nikon digital RGB camera",
@@ -47,7 +47,12 @@
           "description": "Concrete surface patch without visible crack",
           "color": "#00AA00",
           "canonical_name": "class.negative",
-          "instances": 47607
+          "instances": 47607,
+          "source_values": [
+            "D/UD",
+            "P/UP",
+            "W/UW"
+          ]
         },
         {
           "id": 1,
@@ -55,9 +60,18 @@
           "description": "Concrete surface patch containing crack",
           "color": "#FF0000",
           "canonical_name": "crack",
-          "instances": 8484
+          "instances": 8484,
+          "source_values": [
+            "D/CD",
+            "P/CP",
+            "W/CW"
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "folder_name",
+        "note": "Each image is labelled by its folder in the official download: D (bridge decks), P (pavements) and W (walls) each hold a cracked folder (CD, CP, CW) and an uncracked folder (UD, UP, UW)."
+      }
     }
   ],
   "statistics": {
@@ -169,7 +183,7 @@
     "year": 2018
   },
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "class.negative",
@@ -182,18 +196,15 @@
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "non-cracked",
-          "negative",
-          "normal",
-          "intact",
-          "healthy"
+          "Negative",
+          "non-cracked"
         ],
         "source_labels": [
           "non-cracked"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "normalized",
         "mapping_confidence": "high",
         "description": "Image-level class for images with no target damage."
       },
@@ -208,7 +219,7 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "crack",
+          "Crack",
           "cracked"
         ],
         "source_labels": [
@@ -216,7 +227,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "normalized",
         "mapping_confidence": "high",
         "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       }
