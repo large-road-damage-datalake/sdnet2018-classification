@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SDNET2018/D\\cracked\\7010-96.jpg",
+      "source": "7010-96.jpg",
       "classes": [
         "cracked"
       ],
@@ -19,7 +19,7 @@
     },
     {
       "file": "sample_02_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SDNET2018/P\\cracked\\101-118.jpg",
+      "source": "101-118.jpg",
       "classes": [
         "cracked"
       ],
@@ -36,7 +36,7 @@
     },
     {
       "file": "sample_03_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SDNET2018/D\\non-cracked\\7035-168.jpg",
+      "source": "7035-168.jpg",
       "classes": [
         "non-cracked"
       ],
@@ -53,7 +53,7 @@
     },
     {
       "file": "sample_04_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SDNET2018/W\\non-cracked\\7113-50.jpg",
+      "source": "7113-50.jpg",
       "classes": [
         "non-cracked"
       ],
@@ -70,7 +70,7 @@
     },
     {
       "file": "sample_05_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SDNET2018/P\\cracked\\008-145.jpg",
+      "source": "008-145.jpg",
       "classes": [
         "cracked"
       ],
@@ -87,7 +87,7 @@
     },
     {
       "file": "sample_06_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SDNET2018/D\\non-cracked\\7015-100.jpg",
+      "source": "7015-100.jpg",
       "classes": [
         "non-cracked"
       ],
@@ -104,7 +104,7 @@
     },
     {
       "file": "sample_07_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SDNET2018/D\\cracked\\7057-209.jpg",
+      "source": "7057-209.jpg",
       "classes": [
         "cracked"
       ],
@@ -121,7 +121,7 @@
     },
     {
       "file": "sample_08_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SDNET2018/P\\cracked\\071-51.jpg",
+      "source": "071-51.jpg",
       "classes": [
         "cracked"
       ],
@@ -138,7 +138,7 @@
     },
     {
       "file": "sample_09_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SDNET2018/P\\non-cracked\\027-187.jpg",
+      "source": "027-187.jpg",
       "classes": [
         "non-cracked"
       ],
@@ -155,7 +155,7 @@
     },
     {
       "file": "sample_10_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SDNET2018/W\\cracked\\7090-218.jpg",
+      "source": "7090-218.jpg",
       "classes": [
         "cracked"
       ],
