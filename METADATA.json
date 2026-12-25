@@ -127,7 +127,8 @@
     "audit_date": "2026-12-10",
     "counted_elsewhere": [],
     "duplicate_files": 13,
-    "reused_by": []
+    "reused_by": [],
+    "cut_from_photos": 230
   },
   "geographic_coverage": {
     "countries": [
